@@ -8,5 +8,10 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('my-i18n-app');
+  protected readonly title = (signal($localize`my-i18n-app`));
+  localesList = [
+    { code: 'en-US', label: 'English' },
+    { code: 'ar-SA', label: 'العربية' }
+  ];
+
 }
